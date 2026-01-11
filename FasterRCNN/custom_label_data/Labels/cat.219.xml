@@ -1,0 +1,25 @@
+<annotation>
+	<folder>my-project-name</folder>
+	<filename>cat.219.jpg</filename>
+	<path>/my-project-name/cat.219.jpg</path>
+	<source>
+		<database>Unspecified</database>
+	</source>
+	<size>
+		<width>488</width>
+		<height>499</height>
+		<depth>3</depth>
+	</size>
+	<object>
+		<name>Cat</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>10</xmin>
+			<ymin>70</ymin>
+			<xmax>482</xmax>
+			<ymax>495</ymax>
+		</bndbox>
+	</object>
+</annotation>
